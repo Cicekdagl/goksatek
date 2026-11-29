@@ -1,0 +1,28 @@
+GÖKSA TEK WEB SİTESİ – HIZLI KILAVUZ
+====================================
+
+YAYINA ALMA (Netlify Drop)
+  1. https://app.netlify.com/drop adresini açın.
+  2. Bu klasörü (veya zip'ten çıkardığınız klasörü) sürükleyip bırakın. Bitti.
+
+SOSYAL MEDYA
+  Şirket hesapları (LinkedIn, Instagram, Facebook) index.html içinde tanımlı:
+  üst şerit, mobil menü, İletişim kartı ve footer.
+
+PROJE KARTLARI
+  script.js dosyasının en üstündeki PROJELER listesini düzenleyin
+  (başlık, konum, açıklama, etiketler, kategori: "kamu" / "ozel").
+
+FOTOĞRAFLAR
+  assets/img/projeler/ klasörüne fotoğraflarınızı (jpg/webp, ~1200x900) koyun,
+  script.js'teki "gorsel" yolunu güncelleyin.
+  Yönetim fotoğrafları: assets/gokhan.jpg ve assets/murat.jpg (dikey; çerçeve 5:7).
+  Aynı adla yenisini koymanız yeterli.
+  Logo: assets/logo.png (yenisini aynı adla koymanız yeterli).
+  Kurumsal görsel: assets/img/kurumsal.svg  -> index.html'de yolu değiştirin.
+  Hero arka planı: styles.css içindeki .hero-bg -> url("assets/img/hero.jpg").
+
+İLETİŞİM FORMU
+  Formspree: https://formspree.io/f/mnpdygrq
+  İlk gerçek gönderimde Formspree, goksatekinsaat@gmail.com'a doğrulama
+  e-postası atabilir; onaylayın.
